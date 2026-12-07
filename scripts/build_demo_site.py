@@ -99,7 +99,7 @@ REAL = (
     "whether another build of that commit passed.",
 )
 REAL_PAGE = ROOT / "studies" / "kubernetes-ci" / "report-unit.html"
-OG_IMAGE = "https://raw.githubusercontent.com/antonsoo/flakemap/main/docs/assets/og.png"
+OG_IMAGE = "https://raw.githubusercontent.com/anthonymerx/flakemap/main/docs/assets/og.png"
 # Link-preview metadata for the published page only; the report itself stays
 # self-contained and makes no network requests.
 HEAD_EXTRA = f"""
@@ -142,7 +142,7 @@ def _metadata(slug: str, title: str, description: str) -> str:
         + f'<meta name="description" content="{escape(description, quote=True)}">'
         + f'<meta property="og:title" content="{escape(title, quote=True)}">'
         + f'<meta property="og:description" content="{escape(description, quote=True)}">'
-        + f'<meta property="og:url" content="https://antonsoo.github.io/flakemap/{slug}.html">'
+        + f'<meta property="og:url" content="https://anthonymerx.github.io/flakemap/{slug}.html">'
     )
 
 
@@ -168,7 +168,7 @@ def build(output: Path) -> list[dict[str, object]]:
         actions = (
             f'<a href="data:application/json;base64,{encoded}" download="{slug}.json">'
             "Download this analysis as JSON</a> · "
-            f'<a href="https://github.com/antonsoo/flakemap/tree/main/{source}">Source fixture</a>'
+            f'<a href="https://github.com/anthonymerx/flakemap/tree/main/{source}">Source fixture</a>'
         )
         extra: dict[str, object] = {}
         if slug in ("generic", "nunit", "pytest"):
@@ -221,7 +221,7 @@ def build(output: Path) -> list[dict[str, object]]:
         label,
         description,
         links_for(slug),
-        f'<a href="https://github.com/antonsoo/flakemap/tree/main/{source}">'
+        f'<a href="https://github.com/anthonymerx/flakemap/tree/main/{source}">'
         "The study: data, method and what it found</a>",
     )
     page = REAL_PAGE.read_text(encoding="utf-8")
