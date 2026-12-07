@@ -37,9 +37,9 @@ dependencies = ["rich>=13.7"]
 pytest = ["pytest>=8.2"]
 
 [project.urls]
-Homepage = "https://antonsoo.github.io/flakemap/"
-Repository = "https://github.com/antonsoo/flakemap"
-Issues = "https://github.com/antonsoo/flakemap/issues"
+Homepage = "https://anthonymerx.github.io/flakemap/"
+Repository = "https://github.com/anthonymerx/flakemap"
+Issues = "https://github.com/anthonymerx/flakemap/issues"
 
 [project.scripts]
 flakemap = "flakemap.cli:main"
@@ -59,23 +59,23 @@ path = "README.md"
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '!\[([^\]]*)\]\((?!https?://)([^)\s]+)\)'
-replacement = '![\1](https://raw.githubusercontent.com/antonsoo/flakemap/main/\2)'
+replacement = '![\1](https://raw.githubusercontent.com/anthonymerx/flakemap/main/\2)'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = 'src="(?!https?://)([^"]+)"'
-replacement = 'src="https://raw.githubusercontent.com/antonsoo/flakemap/main/\1"'
+replacement = 'src="https://raw.githubusercontent.com/anthonymerx/flakemap/main/\1"'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = 'srcset="(?!https?://)([^"]+)"'
-replacement = 'srcset="https://raw.githubusercontent.com/antonsoo/flakemap/main/\1"'
+replacement = 'srcset="https://raw.githubusercontent.com/anthonymerx/flakemap/main/\1"'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\((?!https?://|#|mailto:)([^)\s]+)\)'
-replacement = '](https://github.com/antonsoo/flakemap/blob/main/\1)'
+replacement = '](https://github.com/anthonymerx/flakemap/blob/main/\1)'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = 'href="(?!https?://|#|mailto:)([^"]+)"'
-replacement = 'href="https://github.com/antonsoo/flakemap/blob/main/\1"'
+replacement = 'href="https://github.com/anthonymerx/flakemap/blob/main/\1"'
 
 [tool.hatch.build.targets.sdist]
 include = ["/src", "/docs/*.md", "/README.md", "/CHANGELOG.md", "/LICENSE*", "/pyproject.toml"]

@@ -13,7 +13,7 @@ this source revision still declares that version.
 
 ```sh
 python -m pip install --force-reinstall \
-  'flakemap[pytest] @ git+https://github.com/antonsoo/flakemap.git@bb6a48e3259dffac29d4ac609934681f2a40b386' \
+  'flakemap[pytest] @ git+https://github.com/anthonymerx/flakemap.git@bb6a48e3259dffac29d4ac609934681f2a40b386' \
   'pytest-rerunfailures>=16.7'
 pytest -p flakemap.pytest_plugin --reruns 2 \
   --flakemap-xml=flakemap-history/run-001.xml tests/

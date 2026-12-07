@@ -95,4 +95,4 @@ cause. Warning-free input cannot establish that every CI artifact was collected.
 
 To compare the next piece of evidence, inspect the original failing-run logs
 against successful runs, for example with
-[Logdelta](https://github.com/antonsoo/logdelta). Flakemap does not fetch those logs.
+[Logdelta](https://github.com/anthonymerx/logdelta). Flakemap does not fetch those logs.

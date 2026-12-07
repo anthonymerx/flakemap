@@ -5,7 +5,7 @@ to the failed attempts and source records.**
 
 [![PyPI](https://img.shields.io/pypi/v/flakemap)](https://pypi.org/project/flakemap/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/live%20demo-heatmap%20report-1c4f63)](https://antonsoo.github.io/flakemap/)
+[![Live demo](https://img.shields.io/badge/live%20demo-heatmap%20report-1c4f63)](https://anthonymerx.github.io/flakemap/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-workbench-ffd21e)](https://huggingface.co/spaces/tonymerx/flakemap)
 
 CI can turn green after a test fails twice and passes on its third attempt.
@@ -19,7 +19,7 @@ failures, compare runners, and look for regressions. Duplicate identifiers and
 conflicting shard metadata stay visibly excluded instead of becoming extra
 statistical samples. Reports are local, self-contained files, with no CI-provider
 account or service required. It pairs with the same author's
-[`logdelta`](https://github.com/antonsoo/logdelta) (diff logs from a failing CI
+[`logdelta`](https://github.com/anthonymerx/logdelta) (diff logs from a failing CI
 run against known-good baselines) once you know *which* test to look at.
 
 **Using pytest retries? Capture them before JUnit loses the evidence.** The
@@ -139,7 +139,7 @@ remain `insufficient_data`, rather than being labeled permanently broken.
 ![Actual Surefire retry evidence, including source records and failed attempts](docs/assets/retry-evidence.png)
 
 Retry inspection is in the CLI and in every generated HTML report. The hosted
-gallery includes the [captured Surefire retry report](https://antonsoo.github.io/flakemap/retry.html),
+gallery includes the [captured Surefire retry report](https://anthonymerx.github.io/flakemap/retry.html),
 alongside the original pytest history and its other examples.
 
 ## When several failures belong to the same investigation
@@ -166,7 +166,7 @@ the original long-history report. Each example states its provenance.
 ## Quickstart
 
 ```console
-$ git clone https://github.com/antonsoo/flakemap && cd flakemap
+$ git clone https://github.com/anthonymerx/flakemap && cd flakemap
 $ uv sync
 $ uv run flakemap examples/demo_project/runs
 ```
@@ -181,7 +181,7 @@ The source corrections described above are not in the tested PyPI 0.3.7 build.
 To use them on your own reports, install this verified public revision:
 
 ```bash
-python -m pip install --force-reinstall "flakemap @ git+https://github.com/antonsoo/flakemap.git@6c14af96a106f71a22ee81efdb5b10e0e5288047"
+python -m pip install --force-reinstall "flakemap @ git+https://github.com/anthonymerx/flakemap.git@6c14af96a106f71a22ee81efdb5b10e0e5288047"
 ```
 
 `--force-reinstall` replaces an existing 0.3.7 installation; this source still
@@ -497,7 +497,7 @@ Reproduce this table: `uv run flakemap examples/demo_project/runs --json`.
   variants but won't merge two differently-worded messages for the same root
   cause. For a Go failure whose message is gotestsum's "Failed", the source
   checkout clusters on the last line the failing test logged from its own
-  `_test.go` file, which is usually the assertion and sometimes is not. That's closer to what [`logdelta`](https://github.com/antonsoo/logdelta)
+  `_test.go` file, which is usually the assertion and sometimes is not. That's closer to what [`logdelta`](https://github.com/anthonymerx/logdelta)
   does on the actual log content once you know which run to inspect.
 - **The flakiness score and classification thresholds are a documented
   heuristic**, not fit against a labeled corpus. They're a reasonable default
@@ -567,4 +567,4 @@ network access is needed beyond `uv sync`.
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

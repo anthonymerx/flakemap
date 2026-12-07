@@ -3,7 +3,7 @@
 ## Setup
 
 ```console
-$ git clone https://github.com/antonsoo/flakemap
+$ git clone https://github.com/anthonymerx/flakemap
 $ cd flakemap
 $ uv sync
 ```
