@@ -137,7 +137,7 @@ for directory in sorted(inputs.iterdir()):
     text = "".join(parsed.text)
     observations = [{**row, "literal": visible(row["value"]) in text} for row in expected]
     generated_links = [
-        href for href in parsed.links if href != "https://github.com/antonsoo/flakemap"
+        href for href in parsed.links if href != "https://github.com/anthonymerx/flakemap"
     ]
     if checked:
         assert all(row["literal"] for row in observations), (directory.name, observations)

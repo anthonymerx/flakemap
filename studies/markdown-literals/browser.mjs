@@ -33,7 +33,7 @@ for (const [engine, type] of Object.entries({ chromium, firefox })) {
           await page.setContent(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Actual Flakemap Markdown report</title><style>${css}</style></head><body><main>${bytes.toString('utf8')}</main></body></html>`);
           const observed = await page.evaluate(() => ({
             images: document.querySelectorAll('img').length,
-            importedLinks: [...document.querySelectorAll('a')].map(a => a.getAttribute('href')).filter(href => href !== 'https://github.com/antonsoo/flakemap'),
+            importedLinks: [...document.querySelectorAll('a')].map(a => a.getAttribute('href')).filter(href => href !== 'https://github.com/anthonymerx/flakemap'),
             codeChildren: document.querySelectorAll('code *').length,
             codeTexts: [...document.querySelectorAll('code')].map(el => el.textContent),
             text: document.body.textContent,

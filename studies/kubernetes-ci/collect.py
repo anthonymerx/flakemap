@@ -31,7 +31,7 @@ HERE = Path(__file__).parent
 BUCKET = "kubernetes-ci-logs"
 API = f"https://storage.googleapis.com/storage/v1/b/{BUCKET}/o"
 OBJECTS = f"https://storage.googleapis.com/{BUCKET}"
-USER_AGENT = "flakemap-study (+https://github.com/antonsoo/flakemap)"
+USER_AGENT = "flakemap-study (+https://github.com/anthonymerx/flakemap)"
 DEFAULT_JOBS = ("ci-kubernetes-integration-master", "ci-kubernetes-unit")
 
 

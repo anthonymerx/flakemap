@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import urlopen
 
-BASE = "https://antonsoo.github.io/flakemap/"
+BASE = "https://anthonymerx.github.io/flakemap/"
 
 
 def main() -> None:
