@@ -563,7 +563,7 @@ network access is needed beyond `uv sync`.
 
 ## License
 
-[MIT](LICENSE) (c) 2026 Anthony Mercer.
+[MIT](LICENSE) (c) 2026-2027 Anthony Mercer.
 
 ---
 
