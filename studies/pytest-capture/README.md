@@ -121,7 +121,7 @@ It does not identify retry relationships from filenames or adjacent XML records.
 
 ## Published example and source installation
 
-[Open the captured pytest report](https://antonsoo.github.io/flakemap/pytest.html).
+[Open the captured pytest report](https://anthonymerx.github.io/flakemap/pytest.html).
 The [clean verification](results/verification.json) retains 438 passing cases on
 Python 3.12 and again on Python 3.10 with minimum direct dependencies, plus 160
 offline report scenarios across both browser engines and themes. These checks
